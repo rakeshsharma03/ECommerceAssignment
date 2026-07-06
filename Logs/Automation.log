@@ -1,0 +1,32 @@
+2026-07-06 12:57:59,737 INFO  com.utility.LoggerUtility - ========== Login Started ==========
+2026-07-06 12:58:00,934 INFO  com.utility.LoggerUtility - Reading Login Data from Excel
+2026-07-06 12:58:03,442 INFO  com.utility.LoggerUtility - Login Successful
+2026-07-06 12:58:03,508 INFO  com.utility.LoggerUtility - ========== Complete Order Test Started ==========
+2026-07-06 12:58:03,564 INFO  com.utility.LoggerUtility - Reading Billing Details from Excel
+2026-07-06 12:58:03,572 INFO  com.utility.LoggerUtility - Searching Product : computer
+2026-07-06 12:58:05,230 INFO  com.utility.LoggerUtility - Search Successful
+2026-07-06 12:58:05,232 INFO  com.utility.LoggerUtility - Sorting Product By Price : Low To High
+2026-07-06 12:58:06,358 INFO  com.utility.LoggerUtility - Sorting Completed Successfully
+2026-07-06 12:58:06,359 INFO  com.utility.LoggerUtility - ========== Search And Sort Test Completed ==========
+2026-07-06 12:58:06,359 INFO  com.utility.LoggerUtility - Opening Product Details Page
+2026-07-06 12:58:08,557 INFO  com.utility.LoggerUtility - Product Page Verified
+2026-07-06 12:58:08,557 INFO  com.utility.LoggerUtility - Adding Product To Cart
+2026-07-06 12:58:09,385 INFO  com.utility.LoggerUtility - Product Successfully Added
+2026-07-06 12:58:09,385 INFO  com.utility.LoggerUtility - Opening Shopping Cart
+2026-07-06 12:58:10,980 INFO  com.utility.LoggerUtility - Shopping Cart Verified
+2026-07-06 12:58:10,980 INFO  com.utility.LoggerUtility - Verifying Price Calculation
+2026-07-06 12:58:11,163 INFO  com.utility.LoggerUtility - Price Verification Successful
+2026-07-06 12:58:11,163 INFO  com.utility.LoggerUtility - Accepting Terms & Conditions
+2026-07-06 12:58:11,293 INFO  com.utility.LoggerUtility - Proceeding To Checkout
+2026-07-06 12:58:15,508 INFO  com.utility.LoggerUtility - Checkout Page Opened
+2026-07-06 12:58:15,508 INFO  com.utility.LoggerUtility - Entering Billing Address
+2026-07-06 12:58:17,126 INFO  com.utility.LoggerUtility - Billing Address Entered Successfully
+2026-07-06 12:58:17,236 INFO  com.utility.LoggerUtility - Billing Continue Clicked
+2026-07-06 12:58:18,408 INFO  com.utility.LoggerUtility - Shipping Address Continued
+2026-07-06 12:58:19,598 INFO  com.utility.LoggerUtility - Shipping Method Selected
+2026-07-06 12:58:20,806 INFO  com.utility.LoggerUtility - Payment Method Selected
+2026-07-06 12:58:21,973 INFO  com.utility.LoggerUtility - Payment Information Continued
+2026-07-06 12:58:21,973 INFO  com.utility.LoggerUtility - Confirming Order
+2026-07-06 12:58:26,298 INFO  com.utility.LoggerUtility - Order Successfully Placed
+2026-07-06 12:58:27,297 INFO  com.utility.LoggerUtility - Returned To Home Page
+2026-07-06 12:58:27,297 INFO  com.utility.LoggerUtility - ========== Complete Order Test Finished Successfully ==========
